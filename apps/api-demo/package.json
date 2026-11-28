@@ -1,0 +1,15 @@
+{
+  "name": "@cargalab/api-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "API de demonstração que recebe os acessos do CargaLab",
+  "main": "src/app.ts",
+  "exports": {
+    ".": "./src/app.ts"
+  },
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "start": "tsx src/main.ts"
+  }
+}
