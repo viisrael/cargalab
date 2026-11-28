@@ -1,0 +1,27 @@
+{
+  "name": "cargalab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CargaLab — testes de carga orientados por Cálculo",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n demo,servidor,web -c yellow,cyan,magenta \"npm run dev -w @cargalab/api-demo\" \"npm run dev -w @cargalab/servidor\" \"npm run dev -w @cargalab/web\"",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p packages/matematica && tsc -p apps/api-demo && tsc -p apps/servidor && tsc -p apps/web",
+    "start": "node scripts/iniciar.mjs"
+  },
+  "dependencies": {
+    "tsx": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "concurrently": "^9.1.0",
+    "typescript": "~5.8.3",
+    "vitest": "^3.2.4"
+  }
+}
