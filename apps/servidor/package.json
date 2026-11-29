@@ -1,0 +1,21 @@
+{
+  "name": "@cargalab/servidor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Controle dos testes, agendamento dos disparos e coleta das medições",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "start": "tsx src/main.ts"
+  },
+  "dependencies": {
+    "@cargalab/matematica": "*",
+    "better-sqlite3": "^11.10.0",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@cargalab/api-demo": "*",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/express": "^5.0.1"
+  }
+}
