@@ -1,0 +1,8 @@
+**/node_modules
+**/dist
+dados
+.git
+.claude
+.env
+*.log
+coverage
