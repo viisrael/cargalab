@@ -164,4 +164,3 @@ O [`Dockerfile`](Dockerfile) gera uma imagem com o servidor (porta 3000) e a API
 - [docs/DEPLOY.md](docs/DEPLOY.md) — imagem Docker, deploy no Coolify e login
 
 - [docs/MATEMATICA.md](docs/MATEMATICA.md) — os quatro módulos de Cálculo, com exemplos conferidos
-- [docs/PROMPTS.md](docs/PROMPTS.md) — registro dos prompts usados no desenvolvimento
